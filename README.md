@@ -31,6 +31,17 @@ See [examples](examples/victory-style-layout.md) for a filled-in layout.
 Part of the cinematic poster toolkit with
 [cinematic-poster-video-editing](https://github.com/Akhilappu1527/cinematic-poster-video-editing).
 
+## Verify your export
+
+Install the checker dependency and run the quality gates:
+
+```bash
+pip install -r requirements.txt
+poster-check export.mp4 --loudness --motion
+```
+
+Details: [docs/using-poster-check.md](docs/using-poster-check.md).
+
 ## Licence
 
 MIT - use freely, including commercially. Credit appreciated, not required.
