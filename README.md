@@ -11,6 +11,8 @@ the layout with your own artwork in minutes.
 - [Red vs black-and-white vote poster](templates/red-vs-bw-vote.md) - split-version engagement layout
 - [Quote hook poster](templates/quote-hook-poster.md) - one emotional line, minimal art
 
+- [Square album cover](templates/square-album-cover.md) - square layout with a worked original example
+
 ## Sizes
 
 | Use | Size | Ratio |
