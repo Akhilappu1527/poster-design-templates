@@ -13,6 +13,8 @@ the layout with your own artwork in minutes.
 
 - [Square album cover](templates/square-album-cover.md) - square layout with a worked original example
 
+- [Wedding invitation](templates/wedding-invitation.md) - names, event details and RSVP layout
+
 ## Sizes
 
 | Use | Size | Ratio |
