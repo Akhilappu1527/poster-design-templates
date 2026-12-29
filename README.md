@@ -13,6 +13,8 @@ the layout with your own artwork in minutes.
 
 - [Square album cover](templates/square-album-cover.md) - square layout with a worked original example
 
+- [Tech product launch](templates/tech-product-launch.md) - product hero, features and CTA
+
 ## Sizes
 
 | Use | Size | Ratio |
